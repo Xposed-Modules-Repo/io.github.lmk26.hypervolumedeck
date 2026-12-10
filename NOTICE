@@ -1,0 +1,41 @@
+HyperVolumeANC
+Copyright 2026 zhhhyyyyyy
+
+HyperVolumeDeck is a modified distribution maintained by lmk26.
+Changes in 1.0.0 include the application name and package, settings UI,
+volume panel layout and per-app volume integration, and headset mode
+switching and confirmation. Historical upstream notices follow.
+
+本项目的部分代码来自第三方开源项目，遵循其原始许可：
+
+1. HyperChanger (https://github.com/ColdP/HyperChanger)
+   Copyright 2026 btm_m, Apache License 2.0
+   使用范围：app/src/main/java/io/github/hypervolumeanc/nav/ 下的底部导航栏实现
+   （GlassNavigation.kt / NativeViewBackdrop.kt / LiquidInteraction.kt /
+   MaterialRoundedPlayerIcons.kt / NavigationStyles.kt），仅修改了包名。
+
+2. AndroidLiquidGlass (https://github.com/Kyant0/AndroidLiquidGlass)
+   Apache License 2.0，通过 Maven 依赖 io.github.kyant0:backdrop / io.github.kyant0:shapes 使用。
+
+3. MIUIX (https://github.com/compose-miuix-ui/miuix)
+   Apache License 2.0，通过 Maven 依赖 top.yukonga.miuix.kmp:* 使用。
+
+以下项目仅作为实现参考，未直接引用其代码：
+
+- HyperCeiler (https://github.com/ReChronoRain/HyperCeiler)：关于页渐变背景与引导页版式参考
+- OppoPods (https://github.com/Leaf-lsgtky/OppoPods)：OPPO 耳机广播接口（上游项目）
+- OppoPods 1812z 分支 (https://github.com/1812z/OppoPods)：同一套 OPPO 耳机广播接口的分支实现
+- HuaweiPods (https://github.com/Nshpiter/HuaweiPods)：Huawei 耳机控制接口
+- SonyPods (https://github.com/Mercury000/SonyPods)：Sony 耳机状态接口
+- LibrePods (https://github.com/kavishdevar/librepods)：AirPods 模式图标参考
+
+图标声明：
+
+- app/src/main/res/drawable/ic_brand_lsposed.xml
+  LSPosed 图标取自 LSPosed 项目（https://github.com/LSPosed/LSPosed），GPL-3.0，
+  仅用于标识本模块所运行的框架。
+- app/src/main/res/drawable/ic_brand_openai.xml
+  OpenAI 标记取自 Simple Icons（https://github.com/simple-icons/simple-icons），CC0-1.0。
+- app/src/main/res/drawable-nodpi/avatar_leaf_lsgtky.jpg、avatar_1812z.jpg
+  取自两位作者的 GitHub 头像（https://github.com/Leaf-lsgtky、https://github.com/1812z），
+  仅用于在主页标注其 OppoPods 项目，版权归作者所有。
