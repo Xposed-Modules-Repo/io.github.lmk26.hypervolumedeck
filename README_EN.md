@@ -8,7 +8,7 @@ Upstream maintenance appears to have paused, so lmk26 created an independently m
 
 ## Screenshots
 
-<img src="docs/screenshots/app-panel.png" alt="Module status, panel components and volume panel settings" width="250"> <img src="docs/screenshots/app-settings.png" alt="Volume panel, module and app settings" width="250">
+<img src="docs/screenshots/app-panel.png" alt="Module status, panel components and volume panel settings" width="250"> <img src="docs/screenshots/app-settings.png" alt="Volume panel, module and app settings" width="250"> <img src="docs/screenshots/volume-panel.jpg" alt="System volume panel with headset mode and per-app volume controls" width="250">
 
 ## Features
 
@@ -28,7 +28,7 @@ Upstream maintenance appears to have paused, so lmk26 created an independently m
 
 ## Installation
 
-1. Get the APK from the [current project’s Releases](https://github.com/Xposed-Modules-Repo/io.github.lmk26.hypervolumedeck/releases).
+1. Get the APK from the [current project’s Releases](https://github.com/lmk26/HyperVolumeDeck/releases).
 2. Enable the module in [LSPosed](https://github.com/LSPosed/LSPosed) with libxposed API 102 support. Select System UI (`com.android.systemui`), Bluetooth Extension (`com.xiaomi.bluetooth`) and MiSound (`com.miui.misound`). MiSound provides the per-app volume panel.
 3. Restart the scopes using the top-right action in the app (root required). Check their connection status on the home screen.
 
