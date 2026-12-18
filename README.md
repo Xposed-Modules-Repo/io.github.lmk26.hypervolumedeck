@@ -8,7 +8,7 @@
 
 ## 应用截图
 
-<img src="docs/screenshots/app-panel.png" alt="模块状态、面板组件和音量面板设置" width="250"> <img src="docs/screenshots/app-settings.png" alt="音量面板、模块与应用设置" width="250">
+<img src="docs/screenshots/app-panel.png" alt="模块状态、面板组件和音量面板设置" width="250"> <img src="docs/screenshots/app-settings.png" alt="音量面板、模块与应用设置" width="250"> <img src="docs/screenshots/volume-panel.jpg" alt="包含耳机模式切换与分应用音量入口的系统音量面板" width="250">
 
 ## 功能
 
@@ -28,7 +28,7 @@
 
 ## 安装
 
-1. 从 [当前项目 Releases](https://github.com/Xposed-Modules-Repo/io.github.lmk26.hypervolumedeck/releases) 获取 APK。
+1. 从 [当前项目 Releases](https://github.com/lmk26/HyperVolumeDeck/releases) 获取 APK。
 2. 在支持 libxposed API 102 的 [LSPosed](https://github.com/LSPosed/LSPosed) 中启用模块，勾选系统界面（`com.android.systemui`）、蓝牙扩展（`com.xiaomi.bluetooth`）和音质音效（`com.miui.misound`）。音质音效提供分应用音量面板。
 3. 用应用右上角的入口重启作用域（需 Root），随后可在首页查看连接状态。
 
